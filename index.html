@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunday School Kids</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">✝️</div>
+      <div>
+        <h1>Sunday School Kids</h1>
+        <div class="tag">Learn • Play • Grow in Christ</div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <button class="tab" data-tab="home" aria-selected="true">Home</button>
+      <button class="tab" data-tab="textbooks">Textbooks</button>
+      <button class="tab" data-tab="quiz">Quiz</button>
+      <button class="tab" data-tab="videos">Videos</button>
+      <button class="tab" data-tab="askai">Ask AI</button>
+      <button id="langToggle" class="tab">മലയാളം</button>
+    </nav>
+
+    <div class="hero">
+      <div class="verse-card">
+        <div class="verse-ref" id="verse-ref">John 9:5</div>
+        <p class="verse-text" id="verse-text">“While I am in the world, I am the light of the world.”</p>
+        <p class="verse-ml" id="verse-ml">"ഞാൻ ലോകത്തിലിരിക്കുമ്പോൾ ലോകത്തിന്റെ വെളിച്ചം ആകുന്നു."</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- friendly SVG placeholder -->
+        <svg viewBox="0 0 600 400" aria-hidden="true"><rect width="600" height="400" fill="#dbeafe"/></svg>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="card">
+        <h2>Welcome! 👋</h2>
+        <p>Explore textbooks (Class 1–12), try a fun quiz, or watch videos. Verse of the day appears above.</p>
+      </div>
+    </section>
+
+    <section id="textbooks" hidden>
+      <h2>Textbooks (Class 1–12)</h2>
+      <div id="textbook-grid" class="grid"></div>
+      <div class="card note">Add your textbook URLs in <code>app.js</code> (textbooks array).</div>
+    </section>
+
+    <section id="quiz" hidden>
+      <h2>Quick Quiz</h2>
+      <div id="quiz-box" class="card"></div>
+      <button id="submit-quiz" class="btn">Submit</button>
+      <div id="quiz-score" class="score" aria-live="polite"></div>
+    </section>
+
+    <section id="videos" hidden>
+      <h2>Videos</h2>
+      <div class="video-wrap">
+        <iframe id="yt-frame" src="https://www.youtube.com/embed/PL12345" title="Videos" allowfullscreen></iframe>
+      </div>
+      <div class="card note">Replace iframe src with your YouTube playlist/video embed link.</div>
+    </section>
+
+    <section id="askai" hidden>
+      <h2>Ask AI (coming soon)</h2>
+      <div class="card">
+        <p>Secure server required for AI; no API keys in browser. We'll add later.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Sunday School
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
